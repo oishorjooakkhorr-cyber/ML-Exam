@@ -1,0 +1,4 @@
+Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,output,timestamp
+Male,Yes,0,Graduate,Yes,14000,21000,236,84,1,Urban,,2026-02-14 00:24:13.739922
+Male,Yes,0,Graduate,Yes,47000,46000,388,192,0,Urban,❌ Loan Rejected (N),2026-02-14 01:03:17.138409
+Male,Yes,0,Graduate,Yes,47000,46000,388,192,0,Urban,❌ Loan Rejected (N),2026-02-14 01:03:19.719956
